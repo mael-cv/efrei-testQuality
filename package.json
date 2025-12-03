@@ -10,7 +10,7 @@
     "lint:fix": "eslint . --ext .ts --fix",
     "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.ts\"",
-    "sonar": "sonar-scanner"
+    "sonar": "node sonar-runner.js"
   },
   "author": "",
   "license": "ISC",
